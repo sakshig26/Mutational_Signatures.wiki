@@ -2,7 +2,7 @@ K-Mers are substring of length "K" that are contained within the biological sequ
 
 In this work, there are two tasks associated with K-Mer analysis:
 * Finding effect of neighbors on mutation motives.
-* # Finding effect of long sequences of mutation motives.
+* Finding effect of long sequences of mutation motives.
 
 # #**Finding effect of neighbors on mutation motives**
 The very first task is to deal with finding out at patient level:
