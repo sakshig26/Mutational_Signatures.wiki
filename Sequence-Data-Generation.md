@@ -26,7 +26,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/SAKSHI~1.GUJ/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/SAKSHI~1.GUJ/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -78,7 +78,7 @@ td
 	border-left:none;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
@@ -107,8 +107,6 @@ CANCER_TYPE_DETAILED | CANCER_TYPE_DETAILED
 SOMATIC_STATUS | Matching with some reference   somatic mutation
 TMB_NONSYNONYMOUS | Tumor mutational burden (TMB)   measures the quantity of mutations found in a tumor
 
-
-
 </body>
 
 </html>
@@ -127,7 +125,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/SAKSHI~1.GUJ/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/SAKSHI~1.GUJ/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -179,7 +177,7 @@ td
 	vertical-align:top;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
