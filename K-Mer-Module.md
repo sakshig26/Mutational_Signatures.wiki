@@ -10,7 +10,7 @@ The very first task is to deal with finding out at patient level:
 * Location of K-Mers
 
 Data-set granularity:
-Chromosome data in VCF file->patient wise mutations->map to reference genome->K-Mer Construction
+Group by Patient id->group by Chromosome ->check type of mutation (sbs,deletion,insertion etc.)->check for start and end position columns->map mutations to reference genome->K-Mer Construction
 
 This work is in progress.
 ![1st](https://user-images.githubusercontent.com/104989737/174603942-2d105149-f382-403d-a12c-0cc0db877e90.PNG)
